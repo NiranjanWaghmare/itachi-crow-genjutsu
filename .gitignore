@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+*.mp4
+*.mov
+/assets/
+/local_audio/
+.env
+/local_assets/
+.env.*
+credentials.json
+*.pem
+*.key

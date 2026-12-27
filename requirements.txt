@@ -1,0 +1,5 @@
+# macOS Apple Silicon, Python 3.11–3.12
+mediapipe==0.10.31
+numpy>=1.26,<2.3
+opencv-contrib-python>=4.10,<5
+pyvirtualcam>=0.14,<0.16
